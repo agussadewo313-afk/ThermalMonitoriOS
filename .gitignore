@@ -1,5 +1,14 @@
-.DS_Store
-xcuserdata/
-*.xcworkspace
+# Xcode & Build Artifacts
+build/
 DerivedData/
-.build/
+*.xcodeproj/
+*.xcworkspace/
+xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# macOS / Windows
+.DS_Store
+Thumbs.db
+desktop.ini
